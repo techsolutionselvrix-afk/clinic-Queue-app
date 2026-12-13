@@ -1,0 +1,45 @@
+.walkin-container {
+  max-width: 600px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.walkin-container h1 {
+  color: #172554;
+  margin-bottom: 8px;
+}
+
+.walkin-container p {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.walkin-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.walkin-container label {
+  font-weight: 600;
+  color: #334155;
+}
+
+.walkin-container input,
+.walkin-container select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  outline: none;
+}
+
+.walkin-container button {
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  margin-top: 10px;
+}

@@ -1,0 +1,62 @@
+.history-container h1 {
+  color: #172554;
+  margin-bottom: 8px;
+}
+
+.history-container > p {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.history-container > input {
+  width: 100%;
+  max-width: 500px;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  margin-bottom: 20px;
+}
+
+.history-patient {
+  background: white;
+  padding: 18px;
+  border-radius: 9px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.history-patient button {
+  padding: 9px 15px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.history-details {
+  background: white;
+  padding: 22px;
+  border-radius: 10px;
+  margin-top: 25px;
+}
+
+.history-details h2 {
+  color: #172554;
+  margin: 15px 0;
+}
+
+.visit-card {
+  background: #f8fafc;
+  padding: 18px;
+  border-radius: 8px;
+  margin-top: 15px;
+  border-left: 4px solid #2563eb;
+}
+
+.visit-card p {
+  margin-top: 10px;
+  color: #475569;
+}

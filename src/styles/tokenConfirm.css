@@ -1,0 +1,73 @@
+.confirm-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f1f5f9;
+  padding: 20px;
+}
+
+.confirm-card {
+  background: white;
+  width: 100%;
+  max-width: 450px;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.success-icon {
+  width: 60px;
+  height: 60px;
+  background: #dcfce7;
+  color: #16a34a;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 35px;
+  margin: 0 auto 20px;
+}
+
+.confirm-card h1 {
+  color: #172554;
+}
+
+.confirm-card > p {
+  color: #64748b;
+  margin: 10px 0 25px;
+}
+
+.token-number {
+  background: #eff6ff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.token-number span {
+  color: #64748b;
+}
+
+.token-number h1 {
+  font-size: 55px;
+  color: #2563eb;
+  margin-top: 10px;
+}
+
+.booking-details {
+  text-align: left;
+  line-height: 2.2;
+  margin-bottom: 20px;
+}
+
+.confirm-card button,
+.confirm-container button {
+  width: 100%;
+  padding: 13px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}

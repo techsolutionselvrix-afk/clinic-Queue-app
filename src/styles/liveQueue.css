@@ -1,0 +1,88 @@
+.live-container {
+  min-height: 100vh;
+  background: #f1f5f9;
+  padding: 25px;
+  text-align: center;
+}
+
+.live-header h1 {
+  color: #172554;
+  font-size: 32px;
+}
+
+.live-header p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.live-current {
+  background: #172554;
+  color: white;
+  padding: 30px;
+  border-radius: 12px;
+  margin: 25px auto;
+  max-width: 600px;
+}
+
+.live-current h1 {
+  font-size: 65px;
+  color: #4ade80;
+  margin: 15px 0;
+}
+
+.my-token {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.my-token h1 {
+  color: #2563eb;
+  font-size: 55px;
+  margin: 15px 0;
+}
+
+.my-token > p {
+  color: #64748b;
+  margin: 8px;
+}
+
+.waiting-info {
+  display: flex;
+  justify-content: space-around;
+  background: #eff6ff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.waiting-info h2 {
+  color: #2563eb;
+}
+
+.waiting-info p {
+  color: #64748b;
+  margin-top: 5px;
+}
+
+.live-upcoming {
+  background: white;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.live-upcoming h2 {
+  margin-bottom: 15px;
+  color: #172554;
+}
+
+.live-patient {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
